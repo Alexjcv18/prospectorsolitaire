@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: dfe4d9f2e0ac343fe87d8cf937459785
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cardBack: {fileID: 21300000, guid: a8185ed8d47594bb8a3b8e2d9233f769, type: 3}
+  - cardFront: {fileID: 21300000, guid: 873a7658b7ec742228520c7b15510f4d, type: 3}
+  - cardBackSilver: {fileID: 21300000, guid: 8382909428efc40dfb1c978ce3041414, type: 3}
+  - cardFrontSilver: {fileID: 21300000, guid: 64b6be280e77b4ac3944f7fce873368c, type: 3}
+  - suitClub: {instanceID: 0}
+  - suitDiamond: {instanceID: 0}
+  - suitHeart: {instanceID: 0}
+  - suitSpade: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
